@@ -11,7 +11,7 @@
 
 | Repository | What it is |
 | --- | --- |
-| [widget-example-integration](https://github.com/easyweek/widget-example-integration) | Add online booking to any website: every way to install the EasyWeek booking widget, with a [live demo](https://easyweek-widget-examples.netlify.app) and guides for WordPress, Wix, Squarespace, Webflow, Shopify, Framer, Google Sites and Jimdo |
+| [widget-example-integration](https://github.com/easyweek/widget-example-integration) | Add online booking to any website: every way to install the EasyWeek booking widget, with a [live demo](https://easyweek-widget-examples.netlify.app) and steps for 18 website builders: WordPress, Wix, Squarespace, Webflow, Shopify, Framer, Hostinger, IONOS, STRATO, Webnode, one.com, GoDaddy, Square Online, Weebly, SITE123, Carrd, Google Sites, Jimdo |
 | [booking-widget-react](https://github.com/easyweek/booking-widget-react) | Booking widget for React and Next.js: one typed component file |
 | [wordpress-booking-plugin](https://github.com/easyweek/wordpress-booking-plugin) | WordPress plugin: floating "Book now" button and the `[easyweek]` shortcode |
 | [easyweek-mcp](https://github.com/easyweek/easyweek-mcp) | Run your EasyWeek business from Claude, ChatGPT, Cursor and VS Code |
