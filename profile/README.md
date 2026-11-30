@@ -14,6 +14,11 @@
 | [widget-example-integration](https://github.com/easyweek/widget-example-integration) | Add online booking to any website: every way to install the EasyWeek booking widget, with a [live demo](https://easyweek-widget-examples.netlify.app) and steps for 18 website builders: WordPress, Wix, Squarespace, Webflow, Shopify, Framer, Hostinger, IONOS, STRATO, Webnode, one.com, GoDaddy, Square Online, Weebly, SITE123, Carrd, Google Sites, Jimdo |
 | [booking-widget-react](https://github.com/easyweek/booking-widget-react) | Booking widget for React and Next.js: one typed component file |
 | [wordpress-booking-plugin](https://github.com/easyweek/wordpress-booking-plugin) | WordPress plugin: floating "Book now" button and the `[easyweek]` shortcode |
+| [joomla-booking-extension](https://github.com/easyweek/joomla-booking-extension) | Joomla extension: floating "Book now" button, the `{easyweek}` tag in articles and a module with the booking form |
+| [drupal-booking-module](https://github.com/easyweek/drupal-booking-module) | Drupal module: floating "Book now" button and a block with the booking form |
+| [typo3-booking-extension](https://github.com/easyweek/typo3-booking-extension) | TYPO3 extension: floating "Book now" button through site settings and a content element with the booking form |
+| [prestashop-booking-module](https://github.com/easyweek/prestashop-booking-module) | PrestaShop module: floating "Book now" button, a booking page for the menu and a widget for themes |
+| [shopware-booking-plugin](https://github.com/easyweek/shopware-booking-plugin) | Shopware 6 plugin: floating "Book now" button and a booking form element for Shopping Experiences |
 | [easyweek-mcp](https://github.com/easyweek/easyweek-mcp) | Run your EasyWeek business from Claude, ChatGPT, Cursor and VS Code |
 | [agent-skills](https://github.com/easyweek/agent-skills) | Skills for Claude Code, Cursor, Codex and GitHub Copilot: add EasyWeek booking to a site, connect the MCP server |
 | [api-documentation](https://github.com/easyweek/api-documentation) | API reference, now on [developers.easyweek.io](https://developers.easyweek.io) |
