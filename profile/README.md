@@ -21,6 +21,7 @@
 | [shopware-booking-plugin](https://github.com/easyweek/shopware-booking-plugin) | Shopware 6 plugin: floating "Book now" button and a booking form element for Shopping Experiences |
 | [magento-booking-module](https://github.com/easyweek/magento-booking-module) | Magento 2 module: floating "Book now" button and a CMS widget with the booking form |
 | [craft-booking-plugin](https://github.com/easyweek/craft-booking-plugin) | Craft CMS plugin: floating "Book now" button and a booking form for Twig templates |
+| [opencart-booking-extension](https://github.com/easyweek/opencart-booking-extension) | OpenCart 4 extension: floating "Book now" button and a module with the booking form for layouts |
 | [easyweek-mcp](https://github.com/easyweek/easyweek-mcp) | Run your EasyWeek business from Claude, ChatGPT, Cursor and VS Code |
 | [agent-skills](https://github.com/easyweek/agent-skills) | Skills for Claude Code, Cursor, Codex and GitHub Copilot: add EasyWeek booking to a site, connect the MCP server |
 | [api-documentation](https://github.com/easyweek/api-documentation) | API reference, now on [developers.easyweek.io](https://developers.easyweek.io) |
