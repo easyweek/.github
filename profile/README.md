@@ -25,7 +25,7 @@
 | [opencart-booking-extension](https://github.com/easyweek/opencart-booking-extension) | OpenCart 4 extension: floating "Book now" button and a module with the booking form for layouts. In the [OpenCart Marketplace](https://www.opencart.com/index.php?route=marketplace/extension/info&extension_id=50988) |
 | [easyweek-mcp](https://github.com/easyweek/easyweek-mcp) | Run your EasyWeek business from Claude, ChatGPT, Cursor and VS Code |
 | [agent-skills](https://github.com/easyweek/agent-skills) | Skills for Claude Code, Cursor, Codex and GitHub Copilot: add EasyWeek booking to a site, connect the MCP server |
-| [api-documentation](https://github.com/easyweek/api-documentation) | API reference, now on [developers.easyweek.io](https://developers.easyweek.io) |
+| [api-documentation](https://github.com/easyweek/api-documentation) | OpenAPI 3 file and Postman collection of the EasyWeek Public API, also in the public [Postman workspace](https://www.postman.com/easyweek-api/easyweek-public-api/overview). Full reference on [developers.easyweek.io](https://developers.easyweek.io) |
 
 ## Features
 
@@ -81,4 +81,6 @@ Paste it before `</body>` and replace `your-company` with your own booking link 
 - [easyweek.io/business](https://easyweek.io/business): product site
 - [Help center](https://support.easyweek.io)
 - [Developers](https://developers.easyweek.io): API and webhooks
+- [Postman workspace](https://www.postman.com/easyweek-api/easyweek-public-api/overview): every API request, ready to send
+- [OpenAPI file](https://github.com/easyweek/api-documentation/blob/master/openapi/easyweek-public-api.yaml): the API for client generators and AI assistants
 - [EasyWeek for AI](https://easyweek.io/business/ai)
