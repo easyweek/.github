@@ -17,6 +17,7 @@
 | [joomla-booking-extension](https://github.com/easyweek/joomla-booking-extension) | Joomla extension: floating "Book now" button, the `{easyweek}` tag in articles and a module with the booking form |
 | [drupal-booking-module](https://github.com/easyweek/drupal-booking-module) | Drupal module: floating "Book now" button and a block with the booking form. On [drupal.org](https://www.drupal.org/project/easyweek_booking) |
 | [typo3-booking-extension](https://github.com/easyweek/typo3-booking-extension) | TYPO3 extension: floating "Book now" button through site settings and a content element with the booking form. In the [TYPO3 Extension Repository](https://extensions.typo3.org/extension/easyweek_booking) |
+| [contao-booking-bundle](https://github.com/easyweek/contao-booking-bundle) | Contao bundle: floating "Book now" button through the website root and a content element with the booking form. Contao 5.7 and 6.0 |
 | [prestashop-booking-module](https://github.com/easyweek/prestashop-booking-module) | PrestaShop module: floating "Book now" button, a booking page for the menu and a widget for themes |
 | [shopware-booking-plugin](https://github.com/easyweek/shopware-booking-plugin) | Shopware 6 plugin: floating "Book now" button and a booking form element for Shopping Experiences |
 | [magento-booking-module](https://github.com/easyweek/magento-booking-module) | Magento 2 module: floating "Book now" button and a CMS widget with the booking form |
